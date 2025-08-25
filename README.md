@@ -1,4 +1,4 @@
-#Snake-Ai-Training
+# Snake-Ai-Training
 ## Table of Content
-###Description
+### Description
 This is a project to train ai to play sanke game in order to reach high scores.
